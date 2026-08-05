@@ -1,0 +1,78 @@
+\documentclass{article}
+\usepackage{amsmath} 
+\usepackage{graphicx} 
+
+
+\begin{document}
+
+
+\begin{figure}
+\includegraphics{teacup} 
+\end{figure}
+
+Many people consider a properly brewed cup of tea to be \emph{essential}
+to a productive afternoon. As the old saying goes, `the secret is in
+the timing.' Serious drinkers even call it their ``liquid muse.'' A
+modest tea budget runs to about \$5 per week, roughly 2\% of a
+typical grocery bill: not bad for something so essential. You can
+add sugar, milk, honey, lemon \ldots the choice is yours. My own
+cupboard always keeps Earl Grey \& Assam on hand, ranked \#1 and \#2
+on a list nobody but me has ever seen.
+
+A trip to the shops therefore needs a short list:
+\begin{itemize}
+  \item Tea
+  \item Milk
+  \item Biscuits
+\end{itemize}
+and, once you are home, an even shorter set of instructions:
+\begin{enumerate}
+  \item Boil the water.
+  \item Steep the tea for three minutes.
+  \item Add milk to taste.
+\end{enumerate}
+
+
+If your happiness $H$ depends on your tea $\alpha$ and your biscuits $\beta$,
+we might write
+\begin{equation}
+H = \alpha + \beta + 1
+\end{equation}
+which could just as well have been written as
+\begin{math} H = \alpha + \beta + 1 \end{math}: the dollar signs are
+only a shorter way of writing the same environment. Enthusiasm for
+tea seems to grow the way $T_n = T_{n-1} + T_{n-2}$ does from week to
+week, and yes, those braces matter: leave them out and you get
+$T_n-1$, a much less impressive formula. If $\omega_k$ is the number
+of biscuits eaten in week $k$, the grand total after $n$ weeks is
+$\Omega = \sum_{k=1}^{n} \omega_k$. Even a cooling pot of tea follows
+the same kind of shape as the textbook formula $\mu = Ae^{Q/RT}$.
+
+Bigger formulas look best on their own line. The two solutions of
+$ax^2 + bx + c = 0$, for instance, are
+\begin{equation}
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}.
+\end{equation}
+
+The amsmath package adds a few more conveniences. Some functions are
+famously awkward to minimise:
+\begin{equation*}
+\min_{x,y}{(1-x)^2 + 100(y-x^2)^2}
+\end{equation*}
+and amsmath's operatorname command lets us name our own operators,
+useful for relating a tea budget's riskiness to the wider market:
+\begin{equation*}
+\beta_i = \frac{\operatorname{Cov}(R_i, R_m)}{\operatorname{Var}(R_m)}
+\end{equation*}
+Longer derivations line up neatly at the equals sign inside an
+align* environment:
+\begin{align*}
+(x+1)^3 &= (x+1)(x+1)(x+1) \\
+&= (x+1)(x^2 + 2x + 1) \\
+&= x^3 + 3x^2 + 3x + 1
+\end{align*}
+And none of it falls apart at the extremes: however many cups of tea
+you sample, $X_1, X_2, \ldots, X_n$, their average settles down
+nicely even as $n$ approaches $\infty$.
+
+\end{document}
